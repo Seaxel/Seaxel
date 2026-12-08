@@ -1,16 +1,23 @@
-## Hi there 👋
+Seaxel
 
-<!--
-**Seaxel/Seaxel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics, hacking, PL, network analysis, IoT.
 
-Here are some ideas to get you started:
+I build things from the ground up — from bare-metal firmware to compilers. Currently developing Reigo, a minimalist systems programming language with ASM-like syntax.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What i do:
+
+Electronics and soldering — circuit design, microcontroller programming, hardware prototyping.
+Hacking and security — reverse engineering, penetration testing, low-level exploitation.
+Programming languages — compiler design, parser implementation, language runtime.
+Network analysis — traffic inspection, protocol reverse engineering, packet crafting.
+IoT — embedded systems, firmware development, sensor networks
+
+Current project:
+
+Reigo — a minimalist systems programming language. Looks like assembly, compiles to native code, no VM, no garbage collector
+Repository: https://github.com/Seaxel/Reigo
+
+Contact:
+
+GitHub: https://github.com/Seaxel
+TikTok: @seaxel
